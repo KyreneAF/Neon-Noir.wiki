@@ -1,4 +1,3 @@
-
 # Users
 ## Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
@@ -29,45 +28,45 @@
 # 1. Songs
 ## Create Songs
 * As a logged in user, I want to be able to post new Songs.
-  - When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet, so that I can share my thoughts and memes with my friends.
+  - When I'm on the `/new-song` page:
+    * I can write and submit a new Song so that I can share my thoughts and memes with my friends.
 
 ## Viewing Songs
 * As a logged in or logged out user, I want to be able to view a selection of the most recent Songs.
   - When I'm on the `/Songs` page:
     * I can view the ten most recently posted Songs, so that I can read and interact with the thoughts and memes of my friends.
-  - As a logged in or logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
+  - As a logged in or logged out user, I want to be able to view a specific Songs and its associated SongComments and SongLikes.
     * When I'm on the `/Songs/:id` page:
-      * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes, so that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+      * I can view the content of the Songs, as well as the associated SongComments and SongLikes, so that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the SongComments.
 
 ## Updating Songs
-* As a logged in user, I want to be able to edit my Songs by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  - When I'm on the `/Songs`, `/Songs/:id`, or `/users/:id/Songs` pages:
+* As a logged in user, I want to be able to edit my Songs by clicking an Edit button associated with the Songs anywhere that Songs appears.
+  - When I'm on the `/songs`, `/songs/:id`, or `/users/:id/songs` pages:
     * I can click "Edit" to make permanent changes to Songs I have posted, so that I can fix any errors I make in my Songs.
 
 ## Deleting Songs
-* As a logged in user, I want to be able to delete my Songs by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
+* As a logged in user, I want to be able to delete my Songs by clicking a Delete button associated with the Songs anywhere that Songs appears.
   - When I'm on the `/Songs`, `/Songs/:id`, or `/users/:id/Songs` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted, so that when I realize I shouldn't have publicly said something, I can easily remove it.
+    * I can click "Delete" to permanently delete a Songs I have posted, so that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 # 2. Comments
 ## Create Comments
 * As a logged in user, I want to be able to post new comments.
-  - When I'm on the `/Songs` page:
+  - When I'm on the `/songs` page:
     * I should be able to click on the "create comment" button.
-    * I can write and submit a new comment on a FauxTweet, so that I can share my comments with my friends about that FauxTweet.
+    * I can write and submit a new comment on a Song, so that I can share my comments with my friends about that Song.
 
 ## Viewing Comments
-* As a logged in or logged out user, I want to be able to view a selection of the most recent comments on a FauxTweet.
-  - When I'm on the `/Songs` page:
+* As a logged in or logged out user, I want to be able to view a selection of the most recent comments on a Song.
+  - When I'm on the `/songs` page:
     * I can view the ten most recently posted comments, so that I can read and interact with the thoughts and memes of my friends.
 
 ## Updating Comments
-* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the FauxTweet.
-  - When I'm on the `/Songs/:id`, or `/users/:id/Songs` pages:
+* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the Song
+  - When I'm on the `/songs/:id`, or `/users/:id/songs` pages:
     * I can click "Edit" to make permanent changes to comments that I have posted, so that I can fix any errors I make in my comments.
 
 ## Deleting Comments
-* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the FauxTweet.
-  - When I'm on the `/Songs/:id`, or `/users/:id/Songs` pages:
+* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the Songs.
+  - When I'm on the `/songs/:id`, or `/users/:id/songs` pages:
     * I can click "Delete" to permanently delete a Comment I have posted, so that when I realize I shouldn't have publicly said something, I can easily remove it.
